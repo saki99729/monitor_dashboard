@@ -1,0 +1,7 @@
+{
+  "name": "EcoSense: Ecosystem Monitoring System",
+  "description": "A high-performance ecosystem monitoring system tracking real-time biodiversity, resource flow, and environmental stability using AI-driven ecological insights.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
